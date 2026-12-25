@@ -77,3 +77,8 @@ html,body{margin:0;height:100%;overflow:hidden;background:#0a2136;color:#fff;fon
 @media (max-width:760px) and (orientation:portrait) and (max-height:640px){.ask{top:10px}#choose .k1{padding:3px 6px 5px;border-width:20px}#choose .k1 b{margin:-14px -8px 0}#choose .k1>span{margin:0 -8px -13px}
 #start .intro p{font-size:14px;line-height:1.45;margin:6px 0 0}#start .intro .plate.big b{font-size:34px;line-height:1.3}#start .intro .plate.big h1{font-size:22px}#start .shades{margin-top:10px}#start .shades button{padding:5px 6px;min-height:0}#start .go{margin-top:12px;gap:8px}#start .go .pill{min-height:46px;padding:4px 14px;gap:8px}#start .go .tw b{font-size:15px}#start .go .tw span{font-size:12px}}
 @media (max-width:350px){#stick{width:118px!important}#tools{gap:4px!important}#tools .ib{width:42px;height:42px}}
+[data-ready="1"] .ft .where{visibility:hidden}
+@media (max-width:760px) and (orientation:portrait){#film video{position:absolute;left:0;top:46%;height:min(100%,125vw);transform:translateY(-50%)}.ft .where{padding:6px 14px;gap:8px;font-size:13px}.ft .where span,.ft .where b{white-space:nowrap;font-size:13px}}
+@media (max-width:760px) and (orientation:portrait){.ft .where{display:flex;flex-wrap:nowrap;align-items:center;min-width:0}.ft .where em{position:static;margin:0}.ft{inset:auto 10px 14px}#skip{padding:6px 16px;min-height:46px}}
+@media (max-width:350px){.ft .where>span{display:none}}
+@media (max-width:760px) and (orientation:portrait) and (max-height:640px){#choose .plate b{line-height:1.45}#choose .plate{overflow:visible}}
