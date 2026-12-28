@@ -12,7 +12,8 @@ import * as F from './exfiles.js';
 const POST = { antique: 1, vintage: 1, islamic: 1, historical: 1, cartoon: 2, candy: 3 };
 export const STYLE = [['اليوم', 'Today'], ['زمان، قبل 1970', 'Before 1970'], ['كرتون', 'Cartoon']], SHADE = [[['', '']], [['لون دافئ', 'Warm'], ['فيلم ملوّن', 'Colour film'], ['أبيض وأسود', 'Black and white']], [['مدينة', 'City blocks'], ['حلوى', 'Candy'], ['استوائي', 'Tropical']]];
 const CELL = 200, EDGE = .5, // the ground pictures reach a little past their square, so that no seam shows
-  wait = () => new Promise(r => setTimeout(r));
+  MC = new MessageChannel(), queue = [], wait = () => new Promise(r => { queue.push(r); MC.port2.postMessage(0); }); MC.port1.onmessage = () => queue.shift()?.(); // a pause that browsers do not slow down in a background tab
+
 export class Stopped extends Error {}
 
 // ---------------------------------------------------------------- the colour film of each shade, the same steps the page applies to its picture
